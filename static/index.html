@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <h1>🌍 Local Dashboard</h1>
+        <p class="subtitle">Get real-time weather and news for any location.</p>
+      </header>
+      <main>
+        <div class="search-box">
+          <input
+            type="text"
+            id="cityInput"
+            placeholder="Enter a city (e.g., London)"
+            class="search-input"
+          />
+          <input
+            type="text"
+            id="countryInput"
+            placeholder="Country code (e.g., UK)"
+            class="search-input"
+          />
+          <button id="searchButton" class="search-btn">Search</button>
+        </div>
+        <div class="dashboard">
+          <section class="panel weather-panel">
+            <h2>⛅ Weather</h2>
+            <div id="weatherDisplay" class="panel-content">
+              <p>Weather data will appear here after search.</p>
+            </div>
+          </section>
+
+          <section class="panel news-panel">
+            <h2>📰 News</h2>
+            <div id="newsDisplay" class="panel-content">
+              <p>Top news headlines will appear here after search.</p>
+            </div>
+          </section>
+        </div>
+      </main>
+      <footer>
+        <p>Powered by FastAPI, OpenWeather & NewsAPI</p>
+      </footer>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

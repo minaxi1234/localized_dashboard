@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+httpx
+redis
+fastapi-cache2
+sqlalchemy
+databases[postgresql]
+argon2-cffi
+python-jose[cryptography]
